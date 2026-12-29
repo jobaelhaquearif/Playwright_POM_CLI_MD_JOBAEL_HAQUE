@@ -1,14 +1,20 @@
 {
-  "name": "playwright_pom_cli_md_jobael_haque",
+  "name": "sauce-demo-playwright-pom",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
- "scripts": {
-  "test": "echo \"Error: no test specified\" && exit 1",
-  "test:login": "npx playwright test tests/login.spec.js"
-},
-  "keywords": [],
-  "author": "",
+  "description": "Data-driven Sauce Demo UI login automation using Playwright Test and Page Object Model.",
+  "scripts": {
+    "test": "playwright test",
+    "test:login": "playwright test tests/login.spec.js"
+  },
+  "keywords": [
+    "playwright",
+    "test-automation",
+    "ui-testing",
+    "page-object-model",
+    "javascript",
+    "sauce-demo"
+  ],
+  "author": "MD Jobael Haque",
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
